@@ -1,1 +1,1 @@
-Welcome to the fe-w3-shopping wiki!
+# [쇼핑하우 DAY1](https://github.com/zel0rd/fe-w3-shopping/wiki/%EC%87%BC%ED%95%91%ED%95%98%EC%9A%B0-Day1)
